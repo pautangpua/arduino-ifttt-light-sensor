@@ -61,7 +61,7 @@ void loop() {
       sunlightPreviouslyDetected = false;
     }
   }
-  delay(10000); // Check every 10 seconds
+  delay(10000); // CHECKS EVERY 10 SEC
 }
 
 // METHOD FOR SENDING CUSTOM NOTIFICATION
